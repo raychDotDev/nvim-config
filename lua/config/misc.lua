@@ -5,9 +5,8 @@ vim.o.showtabline = 2
 vim.opt.relativenumber = true
 vim.opt.number = true
 vim.opt.cursorline = false
-vim.opt.showmode = false
+vim.opt.showmode = true 
 vim.opt.clipboard = 'unnamedplus'
-vim.opt.wrap = false
 
 vim.opt.splitright = true
 vim.opt.splitbelow = true
