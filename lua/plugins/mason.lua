@@ -10,11 +10,31 @@ return {
 				ensure_installed = {
 					'lua_ls',
 					'ts_ls',
-					'denols'
+					'denols',
 					-- 'zls'
 				},
 			}
 			-- vim.lsp.enable("zls")
+			-- vim.lsp.enable("csharp-ls")
+			-- vim.lsp.config["csharp-ls"] = {
+			-- 	on_attach = on_attach,
+			-- 	capabilities = capabilities,
+			-- 	cmd = function(dispatchers, config)
+			-- 		--- NOTE: csharp-ls is using rpc to communicate with editor, not stdout, so you need to write it in this way
+			-- 		return vim.lsp.rpc.start({ 'csharp-ls', '--features', 'metadata-uris' }, dispatchers, {
+			-- 			-- csharp-ls attempt to locate sln, slnx or csproj files from cwd, so set cwd to root directory.
+			-- 			-- If cmd_cwd is provided, use it instead.
+			-- 			cwd = config.cmd_cwd or config.root_dir,
+			-- 			env = config.cmd_env,
+			-- 			detached = config.detached,
+			-- 		})
+			-- 	end,
+			-- 	flags = {
+			-- 		--allow_incremental_sync = false,
+			-- 	},
+			-- }
+			-- ....
+			-- ....
 			vim.lsp.enable("ols")
 			vim.lsp.config["ols"] = {
 				init_options = {
